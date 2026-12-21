@@ -1,0 +1,173 @@
+
+
+StatusCode        : 200
+StatusDescription : OK
+Content           : 
+                    
+                    
+                    
+                      
+                    
+                    <!DOCTYPE html>
+                    <html
+                      lang="en"
+                      
+                      data-color-mode="auto" data-light-theme="light" data-dark-theme="dark"
+                      data-a11y-animated-images="system" data-a11y-link-underlines="true"
+                      data-css-f...
+RawContent        : HTTP/1.1 200 OK
+                    Vary: X-PJAX, X-PJAX-Container, Turbo-Visit, Turbo-Frame, X-Requested-With, 
+                    X-GitHub-Client-Version, Sec-Fetch-Site,Accept-Encoding, Accept, X-Requested-With
+                    Strict-Transport-Securit...
+Forms             : {}
+Headers           : {[Vary, X-PJAX, X-PJAX-Container, Turbo-Visit, Turbo-Frame, X-Requested-With, 
+                    X-GitHub-Client-Version, Sec-Fetch-Site,Accept-Encoding, Accept, X-Requested-With], 
+                    [Strict-Transport-Security, max-age=31536000; includeSubdomains; preload], [X-Frame-Options, 
+                    deny], [X-Content-Type-Options, nosniff]...}
+Images            : {@{innerHTML=; innerText=; outerHTML=<IMG class=LightImage__i9mM_d alt="" 
+                    src="https://github.githubassets.com/assets/platform-025c223913033b6d.webp" width=240 height=150>; 
+                    outerText=; tagName=IMG; class=LightImage__i9mM_d; alt=; 
+                    src=https://github.githubassets.com/assets/platform-025c223913033b6d.webp; width=240; height=150}, 
+                    @{innerHTML=; innerText=; outerHTML=<IMG class=DarkImage__B4rswp alt="" 
+                    src="https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp" width=240 
+                    height=150>; outerText=; tagName=IMG; class=DarkImage__B4rswp; alt=; 
+                    src=https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp; width=240; 
+                    height=150}, @{innerHTML=; innerText=; outerHTML=<IMG class=LightImage__i9mM_d alt="" 
+                    src="https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp" width=240 height=150>; 
+                    outerText=; tagName=IMG; class=LightImage__i9mM_d; alt=; 
+                    src=https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp; width=240; height=150}, 
+                    @{innerHTML=; innerText=; outerHTML=<IMG class=DarkImage__B4rswp alt="" 
+                    src="https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp" width=240 
+                    height=150>; outerText=; tagName=IMG; class=DarkImage__B4rswp; alt=; 
+                    src=https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp; width=240; 
+                    height=150}...}
+InputFields       : {@{innerHTML=; innerText=; outerHTML=<INPUT aria-haspopup=dialog aria-expanded=false 
+                    spellcheck=false role=combobox aria-label="Go to file" aria-describedby="_R_a69la9lik5_ 
+                    _R_a69la9lik5H1_" aria-controls=file-results-list class=prc-components-Input-IwWrt 
+                    data-component="input" placeholder="Go to file" autoCorrect="off">; outerText=; tagName=INPUT; 
+                    aria-haspopup=dialog; aria-expanded=false; spellcheck=false; role=combobox; aria-label=Go to file; 
+                    aria-describedby=_R_a69la9lik5_ _R_a69la9lik5H1_; aria-controls=file-results-list; 
+                    class=prc-components-Input-IwWrt; data-component=input; placeholder=Go to file; autoCorrect=off}}
+Links             : {@{innerHTML=Skip to content; innerText=Skip to content; outerHTML=<A class="px-2 tmp-py-4 
+                    color-bg-accent-emphasis color-fg-on-emphasis show-on-focus js-skip-to-content" 
+                    href="#start-of-content" data-skip-target-assigned="false">Skip to content</A>; outerText=Skip to 
+                    content; tagName=A; class=px-2 tmp-py-4 color-bg-accent-emphasis color-fg-on-emphasis 
+                    show-on-focus js-skip-to-content; href=#start-of-content; data-skip-target-assigned=false}, 
+                    @{innerHTML=<SVG aria-hidden=true class="octicon octicon-mark-github" style="VERTICAL-ALIGN: 
+                    text-bottom" overflow="visible" display="inline-block" fill="currentColor" height="32" width="32" 
+                    viewBox="0 0 24 24" focusable="false" data-component="Octicon"><PATH d="M10.226 
+                    17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 
+                    1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 
+                    2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 
+                    2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 
+                    2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 
+                    11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 
+                    1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 
+                    0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 
+                    0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 
+                    1.437-.719.382-.381.674-.718.944-.943"></PATH></SVG>; innerText=; outerHTML=<A aria-label=Homepage 
+                    class=logo__bX9RKh href="/" data-analytics-event='{"action":"homepage","tag":"link","context":"logo
+                    ","location":"header","label":"homepage_link_logo_header"}'><SVG aria-hidden=true class="octicon 
+                    octicon-mark-github" style="VERTICAL-ALIGN: text-bottom" overflow="visible" display="inline-block" 
+                    fill="currentColor" height="32" width="32" viewBox="0 0 24 24" focusable="false" 
+                    data-component="Octicon"><PATH d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 
+                    0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 
+                    1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 
+                    2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 
+                    2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 
+                    11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 
+                    1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 
+                    0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 
+                    0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 
+                    1.437-.719.382-.381.674-.718.944-.943"></PATH></SVG></A>; outerText=; tagName=A; 
+                    aria-label=Homepage; class=logo__bX9RKh; href=/; data-analytics-event={"action":"homepage","tag":"l
+                    ink","context":"logo","location":"header","label":"homepage_link_logo_header"}}, @{innerHTML=<SPAN 
+                    class=Primer_Brand__Button-module__Button__text___ED0bX><SPAN 
+                    class="Primer_Brand__Text-module__Text___XeGJJ 
+                    Primer_Brand__Text-module__Text-font--mona-sans___a8XJD 
+                    Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX 
+                    Primer_Brand__Text-module__Text--weight-medium___qJKf_ 
+                    Primer_Brand__Button-module__Button--label___qrkyz 
+                    Primer_Brand__Button-module__Button--label-subtle___8ndWH"><SVG aria-hidden=true class="octicon 
+                    octicon-person" style="VERTICAL-ALIGN: text-bottom" overflow="visible" display="inline-block" 
+                    fill="currentColor" height="16" width="16" viewBox="0 0 16 16" focusable="false" 
+                    data-component="Octicon"><PATH d="M10.561 8.073a6.005 6.005 0 0 1 3.432 5.142.75.75 0 1 1-1.498.07 
+                    4.5 4.5 0 0 0-8.99 0 .75.75 0 0 1-1.498-.07 6.004 6.004 0 0 1 3.431-5.142 3.999 3.999 0 1 1 5.123 
+                    0ZM10.5 5a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></PATH></SVG><SPAN class=visually-hidden>Sign 
+                    in</SPAN></SPAN></SPAN>; innerText=Sign in; outerHTML=<A 
+                    class="Primer_Brand__Button-module__Button___scH9Z 
+                    Primer_Brand__Button-module__Button--subtle___F7pEE 
+                    Primer_Brand__Button-module__Button--size-small___zQrEw cta__xkenoh" 
+                    href="/login?return_to=https%3A%2F%2Fgithub.com%2FNolalaina%2FAgrotrace%2Ftree%2Fmain" data-analyti
+                    cs-event='{"action":"sign_in","tag":"link","context":"auth_cta","location":"header","label":"sign_i
+                    n_link_auth_cta_header"}' 
+                    data-hydro-click-hmac="09386b8d69e5b6b2a93ab698e30909399746703323392da48fc7d1c5dfd3597f" 
+                    data-hydro-click='{"event_type":"authentication.click","payload":{"location_in_page":"site header m
+                    enu","repository_id":null,"auth_type":"SIGN_UP","originating_url":"https://github.com/Nolalaina/Agr
+                    otrace/tree/main","user_id":null}}'><SPAN 
+                    class=Primer_Brand__Button-module__Button__text___ED0bX><SPAN 
+                    class="Primer_Brand__Text-module__Text___XeGJJ 
+                    Primer_Brand__Text-module__Text-font--mona-sans___a8XJD 
+                    Primer_Brand__Text-module__Text--default___GhPh_ Primer_Brand__Text-module__Text--100___B2ueX 
+                    Primer_Brand__Text-module__Text--weight-medium___qJKf_ 
+                    Primer_Brand__Button-module__Button--label___qrkyz 
+                    Primer_Brand__Button-module__Button--label-subtle___8ndWH"><SVG aria-hidden=true class="octicon 
+                    octicon-person" style="VERTICAL-ALIGN: text-bottom" overflow="visible" display="inline-block" 
+                    fill="currentColor" height="16" width="16" viewBox="0 0 16 16" focusable="false" 
+                    data-component="Octicon"><PATH d="M10.561 8.073a6.005 6.005 0 0 1 3.432 5.142.75.75 0 1 1-1.498.07 
+                    4.5 4.5 0 0 0-8.99 0 .75.75 0 0 1-1.498-.07 6.004 6.004 0 0 1 3.431-5.142 3.999 3.999 0 1 1 5.123 
+                    0ZM10.5 5a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"></PATH></SVG><SPAN class=visually-hidden>Sign 
+                    in</SPAN></SPAN></SPAN></A>; outerText=Sign in; tagName=A; 
+                    class=Primer_Brand__Button-module__Button___scH9Z 
+                    Primer_Brand__Button-module__Button--subtle___F7pEE 
+                    Primer_Brand__Button-module__Button--size-small___zQrEw cta__xkenoh; 
+                    href=/login?return_to=https%3A%2F%2Fgithub.com%2FNolalaina%2FAgrotrace%2Ftree%2Fmain; data-analytic
+                    s-event={"action":"sign_in","tag":"link","context":"auth_cta","location":"header","label":"sign_in_
+                    link_auth_cta_header"}; 
+                    data-hydro-click-hmac=09386b8d69e5b6b2a93ab698e30909399746703323392da48fc7d1c5dfd3597f; 
+                    data-hydro-click={"event_type":"authentication.click","payload":{"location_in_page":"site header me
+                    nu","repository_id":null,"auth_type":"SIGN_UP","originating_url":"https://github.com/Nolalaina/Agro
+                    trace/tree/main","user_id":null}}}, @{innerHTML=<SPAN aria-hidden=true 
+                    class=Thumbnail__vqvSAN><IMG class=LightImage__i9mM_d alt="" 
+                    src="https://github.githubassets.com/assets/platform-025c223913033b6d.webp" width=240 
+                    height=150><IMG class=DarkImage__B4rswp alt="" 
+                    src="https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp" width=240 
+                    height=150></SPAN><SPAN class=Icon__xpGsPX><SVG aria-hidden=true class="octicon octicon-stack" 
+                    style="VERTICAL-ALIGN: text-bottom" overflow="visible" display="inline-block" fill="currentColor" 
+                    height="16" width="16" viewBox="0 0 16 16" focusable="false" data-component="Octicon"><PATH 
+                    d="M7.122.392a1.75 1.75 0 0 1 1.756 0l5.003 2.902c.83.481.83 1.68 0 2.162L8.878 8.358a1.75 1.75 0 
+                    0 1-1.756 0L2.119 5.456a1.251 1.251 0 0 1 0-2.162ZM8.125 1.69a.248.248 0 0 0-.25 0l-4.63 2.685 
+                    4.63 2.685a.248.248 0 0 0 .25 0l4.63-2.685ZM1.601 7.789a.75.75 0 0 1 1.025-.273l5.249 
+                    3.044a.248.248 0 0 0 .25 0l5.249-3.044a.75.75 0 0 1 .752 1.298l-5.248 3.044a1.75 1.75 0 0 1-1.756 
+                    0L1.874 8.814A.75.75 0 0 1 1.6 7.789Zm0 3.5a.75.75 0 0 1 1.025-.273l5.249 3.044a.248.248 0 0 0 .25 
+                    0l5.249-3.044a.75.75 0 0 1 .752 1.298l-5.248 3.044a1.75 1.75 0 0 1-1.756 0l-5.248-3.044a.75.75 0 0 
+                    1-.273-1.025Z"></PATH></SVG></SPAN><SPAN class=Copy__CMyHbK><SPAN class=LinkTitle__B7iBkM><SPAN 
+                    class=LinkText__Lw-n5M>GitHub</SPAN></SPAN><SPAN class=Subtitle__DzvloX>Repository hosting, code 
+                    review, and collaboration</SPAN></SPAN>; innerText=GitHubRepository hosting, code review, and 
+                    collaboration; outerHTML=<A class="Link__Q0qcrF Card__w-iBF7" href="https://github.com/platform" da
+                    ta-analytics-event='{"action":"github","tag":"link","context":"products","location":"navbar","label
+                    ":"github_link_products_navbar"}'><SPAN aria-hidden=true class=Thumbnail__vqvSAN><IMG 
+                    class=LightImage__i9mM_d alt="" 
+                    src="https://github.githubassets.com/assets/platform-025c223913033b6d.webp" width=240 
+                    height=150><IMG class=DarkImage__B4rswp alt="" 
+                    src="https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp" width=240 
+                    height=150></SPAN><SPAN class=Icon__xpGsPX><SVG aria-hidden=true class="octicon octicon-stack" 
+                    style="VERTICAL-ALIGN: text-bottom" overflow="visible" display="inline-block" fill="currentColor" 
+                    height="16" width="16" viewBox="0 0 16 16" focusable="false" data-component="Octicon"><PATH 
+                    d="M7.122.392a1.75 1.75 0 0 1 1.756 0l5.003 2.902c.83.481.83 1.68 0 2.162L8.878 8.358a1.75 1.75 0 
+                    0 1-1.756 0L2.119 5.456a1.251 1.251 0 0 1 0-2.162ZM8.125 1.69a.248.248 0 0 0-.25 0l-4.63 2.685 
+                    4.63 2.685a.248.248 0 0 0 .25 0l4.63-2.685ZM1.601 7.789a.75.75 0 0 1 1.025-.273l5.249 
+                    3.044a.248.248 0 0 0 .25 0l5.249-3.044a.75.75 0 0 1 .752 1.298l-5.248 3.044a1.75 1.75 0 0 1-1.756 
+                    0L1.874 8.814A.75.75 0 0 1 1.6 7.789Zm0 3.5a.75.75 0 0 1 1.025-.273l5.249 3.044a.248.248 0 0 0 .25 
+                    0l5.249-3.044a.75.75 0 0 1 .752 1.298l-5.248 3.044a1.75 1.75 0 0 1-1.756 0l-5.248-3.044a.75.75 0 0 
+                    1-.273-1.025Z"></PATH></SVG></SPAN><SPAN class=Copy__CMyHbK><SPAN class=LinkTitle__B7iBkM><SPAN 
+                    class=LinkText__Lw-n5M>GitHub</SPAN></SPAN><SPAN class=Subtitle__DzvloX>Repository hosting, code 
+                    review, and collaboration</SPAN></SPAN></A>; outerText=GitHubRepository hosting, code review, and 
+                    collaboration; tagName=A; class=Link__Q0qcrF Card__w-iBF7; href=https://github.com/platform; data-a
+                    nalytics-event={"action":"github","tag":"link","context":"products","location":"navbar","label":"gi
+                    thub_link_products_navbar"}}...}
+ParsedHtml        : System.__ComObject
+RawContentLength  : 353453
+
+
+
